@@ -1,0 +1,101 @@
+<section id="contact" class="contact-section">
+  <h2>Contactez-moi</h2>
+
+  <div class="contact-container">
+
+    <!-- Partie gauche -->
+    <div class="contact-info">
+      <h3>Discutons 👋</h3>
+      <p>N'hésitez pas à me contacter pour toute opportunité ou collaboration.</p>
+
+     
+    </div>
+
+    <!-- Partie droite (formulaire) -->
+    <div class="contact-form">
+      <form action="https://formspree.io/f/xlgakewr" method="POST">
+        <input type="text" name="name" placeholder="Votre nom" required>
+        <input type="email" name="email" placeholder="Votre email" required>
+        <textarea name="message" placeholder="Votre message" required></textarea>
+        <button type="submit">Envoyer ✉️</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+
+<style>
+  .contact-section {
+  padding: 80px 20px;
+  text-align: center;
+  color: rgb(12, 1, 1);
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+/* CARD STYLE */
+.contact-info, .contact-form {
+  background: rgba(145, 25, 25, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  width: 300px;
+  box-shadow: 0 0 20px rgba(128, 0, 255, 0.2);
+  transition: 0.3s;
+}
+
+.contact-info:hover, .contact-form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 30px rgba(128, 0, 255, 0.5);
+}
+
+/* SOCIALS */
+.socials a {
+  margin: 10px;
+  font-size: 20px;
+  color: white;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  color: #a855f7;
+}
+
+/* FORM */
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin: 10px 0;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+}
+
+.contact-form button {
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(45deg, #9333ea, #a855f7);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  transform: scale(1.05);
+}
+</style>
